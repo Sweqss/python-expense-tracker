@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-12-20",
+        "category": "Clothes",
+        "amount": 500.0,
+        "description": "balenci"
+    },
+    {
+        "date": "2026-12-20",
+        "category": "Subscription",
+        "amount": 20.0,
+        "description": "claude pro"
+    }
+]
